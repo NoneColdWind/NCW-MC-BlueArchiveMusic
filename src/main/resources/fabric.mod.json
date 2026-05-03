@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "ncw_music",
+	"version": "${version}",
+	"name": "BlueArchiveMusic Mod",
+	"description": "?",
+	"authors": [
+		"NoneColdWind"
+	],
+	"contact": {
+		"homepage": "https://github.com/NoneColdWind",
+		"sources": "https://github.com/NoneColdWind/NCW-MC26.1.2-Fabric-BlueArchiveMusic"
+	},
+	"license": "GPL v3",
+	"icon": "assets/ncw_music/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"cn.ncw.music.NCWMusic"
+		],
+		"fabric-datagen": [
+			"cn.ncw.music.NCWMusicDataGenerator"
+		]
+	},
+	"mixins": [
+		"ncw_music.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

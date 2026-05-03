@@ -1,0 +1,28 @@
+package cn.ncw.music.datagen;
+
+import cn.ncw.music.base.CommonVariable;
+import cn.ncw.music.item.NCWModItems;
+import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
+import net.minecraft.core.HolderLookup;
+import org.jspecify.annotations.NonNull;
+
+import java.util.concurrent.CompletableFuture;
+
+public class ModChineseLangProvider extends FabricLanguageProvider {
+
+    public ModChineseLangProvider(FabricPackOutput dataOutput, CompletableFuture<HolderLookup.Provider> registryLookup) {
+        // Specifying zh_cn is optional, as it's the default language code
+        super(dataOutput, "zh_cn", registryLookup);
+    }
+
+    @Override
+    public void generateTranslations(HolderLookup.@NonNull Provider holderLookup, @NonNull TranslationBuilder translationBuilder) {
+        for (String id : CommonVariable.BlueArchiveMusicIds) {
+            translationBuilder.add(NCWModItems.MUSIC_DISC_ITEMS.get(id), "音乐唱片");
+            translationBuilder.add(NCWModItems.MUSIC_DISC_ITEMS.get(id) + ".desc", CommonVariable.get_desc(id));
+        }
+
+    }
+
+}

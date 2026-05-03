@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ncw_music:theme_60"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_theme_60": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ncw_music:theme_59_title"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_theme_60"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ncw_music:theme_60"
+    ]
+  }
+}

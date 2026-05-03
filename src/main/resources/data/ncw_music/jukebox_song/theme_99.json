@@ -1,0 +1,8 @@
+{
+    "comparator_output": 15,
+    "description": {
+        "translate": "ncw_music:theme_99.desc"
+    },
+    "length_in_seconds": 119.0,
+    "sound_event": "ncw_music:music_disc.theme_99"
+}

@@ -1,0 +1,8 @@
+{
+    "comparator_output": 15,
+    "description": {
+        "translate": "ncw_music:theme_85_chorus.desc"
+    },
+    "length_in_seconds": 54.0,
+    "sound_event": "ncw_music:music_disc.theme_85_chorus"
+}
