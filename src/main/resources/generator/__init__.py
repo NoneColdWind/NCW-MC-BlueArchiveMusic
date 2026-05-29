@@ -2,7 +2,7 @@ from typing import Literal
 
 PACK_PATH: str = "music_pack"
 
-NAME_SPACE: str = "ncw_music"
+NAME_SPACE: str = "blue_archive_music"
 
 DATA_PATH: str = "res/data.json"
 

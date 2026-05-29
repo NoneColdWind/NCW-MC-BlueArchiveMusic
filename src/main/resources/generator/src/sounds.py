@@ -4,6 +4,8 @@ from ..const import data, data_keys
 
 import json
 
+
+
 def gen_sounds():
     path: str = f"assets\\{NAME_SPACE}"
     sounds: dict = {}
@@ -14,6 +16,9 @@ def gen_sounds():
                 f"{NAME_SPACE}:{MUSIC_PATH}/{key}"
             ]
         }
+    
+    
+    
     with open(f"{path}\\sounds.json", "w+") as f:
         json.dump(sounds, f, indent=4)
 

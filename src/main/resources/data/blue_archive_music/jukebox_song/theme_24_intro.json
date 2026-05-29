@@ -1,0 +1,8 @@
+{
+    "comparator_output": 15,
+    "description": {
+        "translate": "blue_archive_music:theme_24_intro.desc"
+    },
+    "length_in_seconds": 23.0,
+    "sound_event": "blue_archive_music:music_disc.theme_24_intro"
+}

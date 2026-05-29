@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "blue_archive_music:theme_02"
+  ],
+  "result": {
+    "id": "blue_archive_music:theme_03"
+  }
+}

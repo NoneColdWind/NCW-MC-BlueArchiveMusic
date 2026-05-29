@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:blue_dye",
+    "B": "minecraft:light_blue_dye",
+    "C": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "result": {
+    "id": "blue_archive_music:theme_01"
+  }
+}

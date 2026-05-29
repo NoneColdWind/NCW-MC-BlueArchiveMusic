@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/template_music_disc",
-  "textures": {
-    "layer0": "ncw_music:item/theme_48_chorus"
-  }
-}

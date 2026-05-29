@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "ncw_music",
+	"id": "blue_archive_music",
 	"version": "${version}",
 	"name": "BlueArchiveMusic Mod",
 	"description": "?",
@@ -12,18 +12,18 @@
 		"sources": "https://github.com/NoneColdWind/NCW-MC26.1.2-Fabric-BlueArchiveMusic"
 	},
 	"license": "GPL v3",
-	"icon": "assets/ncw_music/icon.png",
+	"icon": "assets/blue_archive_music/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"cn.ncw.music.NCWMusic"
+			"cn.ncw.blue_archive_music.BAMusic"
 		],
 		"fabric-datagen": [
-			"cn.ncw.music.NCWMusicDataGenerator"
+			"cn.ncw.blue_archive_music.BAMusicDataGenerator"
 		]
 	},
 	"mixins": [
-		"ncw_music.mixins.json"
+		"blue_archive_music.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.19.2",
