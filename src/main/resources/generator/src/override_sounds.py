@@ -17,7 +17,8 @@ def gen_override_sounds():
         music_menu["sounds"].append(
             {
                 "name": f"blue_archive_music:music/{i}",
-                "stream": True
+                "stream": True,
+                "volume": 0.4
             }
         )
 
@@ -29,7 +30,8 @@ def gen_override_sounds():
             
             _dict = {
                 "name": f"blue_archive_music:music/{i.replace('.ogg', '')}",
-                "stream": True
+                "stream": True,
+                "volume": 0.4
             }
         
             music_creative["sounds"].append(_dict)
