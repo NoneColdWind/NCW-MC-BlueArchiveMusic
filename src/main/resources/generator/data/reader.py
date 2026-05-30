@@ -5,7 +5,7 @@ from typing import Literal, Union
 
 Data = dict[str, dict[Literal["code", "name", "duration", "artist"], Union[str, int]]]
 
-def get_data(path: str) -> (Data, list[str]):
+def get_data(path: str) -> tuple[Data, list[str]]:
     with open(path, "r") as f:
         data: Data = json.load(f)
     data_keys = data.keys()

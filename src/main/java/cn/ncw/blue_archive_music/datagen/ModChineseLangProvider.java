@@ -20,8 +20,9 @@ public class ModChineseLangProvider extends FabricLanguageProvider {
     public void generateTranslations(HolderLookup.@NonNull Provider holderLookup, @NonNull TranslationBuilder translationBuilder) {
         for (String id : CommonVariable.BlueArchiveMusicIds) {
             translationBuilder.add(BAModItems.MUSIC_DISC_ITEMS.get(id), "音乐唱片");
-            translationBuilder.add(BAModItems.MUSIC_DISC_ITEMS.get(id) + ".desc", CommonVariable.get_desc(id));
+            translationBuilder.add(BAModItems.MUSIC_DISC_ITEMS.get(id).getDescriptionId() + ".desc", CommonVariable.get_desc(id));
             translationBuilder.add("blue_archive_music.music." + id, CommonVariable.get_desc(id));
+            translationBuilder.add("sound.music_disc.blue_archive_music." + id, "音乐唱片: 播放");
         }
 
     }

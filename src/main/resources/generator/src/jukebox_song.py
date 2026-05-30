@@ -10,7 +10,7 @@ def gen_jukebox_songs():
         jukebox_song: dict = {
             "comparator_output": 15,
             "description": {
-                "translate": f"{NAME_SPACE}:{key}.desc"
+                "translate": f"item.{NAME_SPACE}.{key}.desc"
             },
             "length_in_seconds": float(str(data[key]["duration"]) + ".0"),
             "sound_event": f"{NAME_SPACE}:music_disc.{key}"

@@ -5,7 +5,25 @@ from ..const import menu
 
 def gen_override_sounds():
 
-    data = json.loads(open("sounds.json").read().replace("\\n", ""))
+    data: dict = json.loads(open("sounds.json").read().replace("\\n", ""))
+    
+    out_of_indexes = [
+        "music.creative",
+        "music.game",
+        "music.menu",
+        "music.credits",
+        "music.dragon",
+        "music.end"
+    ]
+    
+    keys = list(data.keys())
+    
+    need_to_be_modified = []
+    
+    for i in keys:
+        if "music." in i and i not in out_of_indexes:
+            need_to_be_modified.append(i)
+            
 
     music_creative = data["music.creative"]
 
@@ -36,6 +54,10 @@ def gen_override_sounds():
         
             music_creative["sounds"].append(_dict)
             music_game["sounds"].append(_dict)
+            
+            for j in need_to_be_modified:
+                data[j]["sounds"].append(_dict)
+            
         
     data["music.creative"] = music_creative
     data["music.game"] = music_game
@@ -43,3 +65,4 @@ def gen_override_sounds():
 
     with open("assets\\minecraft\\sounds.json", "w+") as f:
         json.dump(data, f, indent=2)
+

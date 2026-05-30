@@ -1,7 +1,7 @@
 {
     "comparator_output": 15,
     "description": {
-        "translate": "blue_archive_music:theme_85_verse.desc"
+        "translate": "item.blue_archive_music.theme_85_verse.desc"
     },
     "length_in_seconds": 80.0,
     "sound_event": "blue_archive_music:music_disc.theme_85_verse"
