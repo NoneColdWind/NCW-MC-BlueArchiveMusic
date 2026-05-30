@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "blue_archive_music:theme_59_short_to_theme_59_title"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_theme_59_short": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "blue_archive_music:theme_59_short"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_theme_59_short",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "blue_archive_music:theme_59_short_to_theme_59_title"
+    ]
+  },
+  "sends_telemetry_event": false
+}
