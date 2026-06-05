@@ -89,11 +89,182 @@
             }
         ]
     },
+    "music.theme_100": {
+        "subtitle": "sound.music.blue_archive_music.theme_100",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_100",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_101": {
+        "subtitle": "sound.music.blue_archive_music.theme_101",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_101",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_102": {
+        "subtitle": "sound.music.blue_archive_music.theme_102",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_102",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_103": {
+        "subtitle": "sound.music.blue_archive_music.theme_103",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_103",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_104": {
+        "subtitle": "sound.music.blue_archive_music.theme_104",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_104",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_105": {
+        "subtitle": "sound.music.blue_archive_music.theme_105",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_105",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_106": {
+        "subtitle": "sound.music.blue_archive_music.theme_106",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_106",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_107": {
+        "subtitle": "sound.music.blue_archive_music.theme_107",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_107",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_108": {
+        "subtitle": "sound.music.blue_archive_music.theme_108",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_108",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_109": {
+        "subtitle": "sound.music.blue_archive_music.theme_109",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_109",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_11": {
         "subtitle": "sound.music.blue_archive_music.theme_11",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_11",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_110": {
+        "subtitle": "sound.music.blue_archive_music.theme_110",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_110",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_113": {
+        "subtitle": "sound.music.blue_archive_music.theme_113",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_113",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_114": {
+        "subtitle": "sound.music.blue_archive_music.theme_114",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_114",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_114_8bit": {
+        "subtitle": "sound.music.blue_archive_music.theme_114_8bit",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_114_8bit",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_115": {
+        "subtitle": "sound.music.blue_archive_music.theme_115",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_115",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_116": {
+        "subtitle": "sound.music.blue_archive_music.theme_116",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_116",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_117": {
+        "subtitle": "sound.music.blue_archive_music.theme_117",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_117",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_118": {
+        "subtitle": "sound.music.blue_archive_music.theme_118",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_118",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_119": {
+        "subtitle": "sound.music.blue_archive_music.theme_119",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_119",
                 "stream": true
             }
         ]
@@ -107,11 +278,200 @@
             }
         ]
     },
+    "music.theme_120": {
+        "subtitle": "sound.music.blue_archive_music.theme_120",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_120",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_121": {
+        "subtitle": "sound.music.blue_archive_music.theme_121",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_121",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_122": {
+        "subtitle": "sound.music.blue_archive_music.theme_122",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_122",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_123": {
+        "subtitle": "sound.music.blue_archive_music.theme_123",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_123",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_124": {
+        "subtitle": "sound.music.blue_archive_music.theme_124",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_124",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_125": {
+        "subtitle": "sound.music.blue_archive_music.theme_125",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_125",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_125_blank": {
+        "subtitle": "sound.music.blue_archive_music.theme_125_blank",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_125_blank",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_127": {
+        "subtitle": "sound.music.blue_archive_music.theme_127",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_127",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_128": {
+        "subtitle": "sound.music.blue_archive_music.theme_128",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_128",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_129": {
+        "subtitle": "sound.music.blue_archive_music.theme_129",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_129",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_13": {
         "subtitle": "sound.music.blue_archive_music.theme_13",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_13",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_130": {
+        "subtitle": "sound.music.blue_archive_music.theme_130",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_130",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_131": {
+        "subtitle": "sound.music.blue_archive_music.theme_131",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_131",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_132": {
+        "subtitle": "sound.music.blue_archive_music.theme_132",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_132",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_133": {
+        "subtitle": "sound.music.blue_archive_music.theme_133",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_133",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_134": {
+        "subtitle": "sound.music.blue_archive_music.theme_134",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_134",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_135": {
+        "subtitle": "sound.music.blue_archive_music.theme_135",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_135",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_136": {
+        "subtitle": "sound.music.blue_archive_music.theme_136",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_136",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_136_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_136_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_136_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_137": {
+        "subtitle": "sound.music.blue_archive_music.theme_137",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_137",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_138": {
+        "subtitle": "sound.music.blue_archive_music.theme_138",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_138",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_139": {
+        "subtitle": "sound.music.blue_archive_music.theme_139",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_139",
                 "stream": true
             }
         ]
@@ -125,11 +485,236 @@
             }
         ]
     },
+    "music.theme_140": {
+        "subtitle": "sound.music.blue_archive_music.theme_140",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_140",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_141": {
+        "subtitle": "sound.music.blue_archive_music.theme_141",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_141",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_142": {
+        "subtitle": "sound.music.blue_archive_music.theme_142",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_142",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_142_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_142_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_142_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_143": {
+        "subtitle": "sound.music.blue_archive_music.theme_143",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_143",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_144": {
+        "subtitle": "sound.music.blue_archive_music.theme_144",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_144",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_145": {
+        "subtitle": "sound.music.blue_archive_music.theme_145",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_145",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_148": {
+        "subtitle": "sound.music.blue_archive_music.theme_148",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_148",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_149": {
+        "subtitle": "sound.music.blue_archive_music.theme_149",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_149",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_15": {
         "subtitle": "sound.music.blue_archive_music.theme_15",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_15",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_150": {
+        "subtitle": "sound.music.blue_archive_music.theme_150",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_150",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_151": {
+        "subtitle": "sound.music.blue_archive_music.theme_151",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_151",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_151_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_151_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_151_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_151_veryshort": {
+        "subtitle": "sound.music.blue_archive_music.theme_151_veryshort",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_151_veryshort",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_152": {
+        "subtitle": "sound.music.blue_archive_music.theme_152",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_152",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_152_title": {
+        "subtitle": "sound.music.blue_archive_music.theme_152_title",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_152_title",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_153": {
+        "subtitle": "sound.music.blue_archive_music.theme_153",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_153",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_154": {
+        "subtitle": "sound.music.blue_archive_music.theme_154",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_154",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_155": {
+        "subtitle": "sound.music.blue_archive_music.theme_155",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_155",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_156": {
+        "subtitle": "sound.music.blue_archive_music.theme_156",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_156",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_157": {
+        "subtitle": "sound.music.blue_archive_music.theme_157",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_157",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_158": {
+        "subtitle": "sound.music.blue_archive_music.theme_158",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_158",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_158_chorus": {
+        "subtitle": "sound.music.blue_archive_music.theme_158_chorus",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_158_chorus",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_158_intro": {
+        "subtitle": "sound.music.blue_archive_music.theme_158_intro",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_158_intro",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_158_verse": {
+        "subtitle": "sound.music.blue_archive_music.theme_158_verse",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_158_verse",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_159": {
+        "subtitle": "sound.music.blue_archive_music.theme_159",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_159",
                 "stream": true
             }
         ]
@@ -143,11 +728,218 @@
             }
         ]
     },
+    "music.theme_160": {
+        "subtitle": "sound.music.blue_archive_music.theme_160",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_160",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_161": {
+        "subtitle": "sound.music.blue_archive_music.theme_161",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_161",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_162": {
+        "subtitle": "sound.music.blue_archive_music.theme_162",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_162",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_163": {
+        "subtitle": "sound.music.blue_archive_music.theme_163",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_163",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_164": {
+        "subtitle": "sound.music.blue_archive_music.theme_164",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_164",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_165": {
+        "subtitle": "sound.music.blue_archive_music.theme_165",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_165",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_167": {
+        "subtitle": "sound.music.blue_archive_music.theme_167",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_167",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_168": {
+        "subtitle": "sound.music.blue_archive_music.theme_168",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_168",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_169": {
+        "subtitle": "sound.music.blue_archive_music.theme_169",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_169",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_17": {
         "subtitle": "sound.music.blue_archive_music.theme_17",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_17",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_170": {
+        "subtitle": "sound.music.blue_archive_music.theme_170",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_170",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_171": {
+        "subtitle": "sound.music.blue_archive_music.theme_171",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_171",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_172": {
+        "subtitle": "sound.music.blue_archive_music.theme_172",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_172",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_173": {
+        "subtitle": "sound.music.blue_archive_music.theme_173",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_173",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_174": {
+        "subtitle": "sound.music.blue_archive_music.theme_174",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_174",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_175": {
+        "subtitle": "sound.music.blue_archive_music.theme_175",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_175",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_176": {
+        "subtitle": "sound.music.blue_archive_music.theme_176",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_176",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_177": {
+        "subtitle": "sound.music.blue_archive_music.theme_177",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_177",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_178": {
+        "subtitle": "sound.music.blue_archive_music.theme_178",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_178",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_179": {
+        "subtitle": "sound.music.blue_archive_music.theme_179",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_179",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_179_inst": {
+        "subtitle": "sound.music.blue_archive_music.theme_179_inst",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_179_inst",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_179_inst2": {
+        "subtitle": "sound.music.blue_archive_music.theme_179_inst2",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_179_inst2",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_179_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_179_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_179_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_179_short_inst": {
+        "subtitle": "sound.music.blue_archive_music.theme_179_short_inst",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_179_short_inst",
                 "stream": true
             }
         ]
@@ -161,11 +953,218 @@
             }
         ]
     },
+    "music.theme_180": {
+        "subtitle": "sound.music.blue_archive_music.theme_180",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_180",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_180_inst": {
+        "subtitle": "sound.music.blue_archive_music.theme_180_inst",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_180_inst",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_181": {
+        "subtitle": "sound.music.blue_archive_music.theme_181",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_181",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_181_chorus": {
+        "subtitle": "sound.music.blue_archive_music.theme_181_chorus",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_181_chorus",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_181_verse": {
+        "subtitle": "sound.music.blue_archive_music.theme_181_verse",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_181_verse",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_182": {
+        "subtitle": "sound.music.blue_archive_music.theme_182",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_182",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_183": {
+        "subtitle": "sound.music.blue_archive_music.theme_183",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_183",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_185_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_185_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_185_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_185_short_inst": {
+        "subtitle": "sound.music.blue_archive_music.theme_185_short_inst",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_185_short_inst",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_186": {
+        "subtitle": "sound.music.blue_archive_music.theme_186",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_186",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_187": {
+        "subtitle": "sound.music.blue_archive_music.theme_187",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_187",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_188": {
+        "subtitle": "sound.music.blue_archive_music.theme_188",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_188",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_189": {
+        "subtitle": "sound.music.blue_archive_music.theme_189",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_189",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_19": {
         "subtitle": "sound.music.blue_archive_music.theme_19",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_19",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_190": {
+        "subtitle": "sound.music.blue_archive_music.theme_190",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_190",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_191": {
+        "subtitle": "sound.music.blue_archive_music.theme_191",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_191",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_192": {
+        "subtitle": "sound.music.blue_archive_music.theme_192",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_192",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_193": {
+        "subtitle": "sound.music.blue_archive_music.theme_193",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_193",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_194": {
+        "subtitle": "sound.music.blue_archive_music.theme_194",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_194",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_195": {
+        "subtitle": "sound.music.blue_archive_music.theme_195",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_195",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_196": {
+        "subtitle": "sound.music.blue_archive_music.theme_196",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_196",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_197": {
+        "subtitle": "sound.music.blue_archive_music.theme_197",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_197",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_198": {
+        "subtitle": "sound.music.blue_archive_music.theme_198",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_198",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_199": {
+        "subtitle": "sound.music.blue_archive_music.theme_199",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_199",
                 "stream": true
             }
         ]
@@ -179,11 +1178,164 @@
             }
         ]
     },
+    "music.theme_201": {
+        "subtitle": "sound.music.blue_archive_music.theme_201",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_201",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_202": {
+        "subtitle": "sound.music.blue_archive_music.theme_202",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_202",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_203": {
+        "subtitle": "sound.music.blue_archive_music.theme_203",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_203",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_204": {
+        "subtitle": "sound.music.blue_archive_music.theme_204",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_204",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_205": {
+        "subtitle": "sound.music.blue_archive_music.theme_205",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_205",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_206": {
+        "subtitle": "sound.music.blue_archive_music.theme_206",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_206",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_207": {
+        "subtitle": "sound.music.blue_archive_music.theme_207",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_207",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_208": {
+        "subtitle": "sound.music.blue_archive_music.theme_208",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_208",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_209": {
+        "subtitle": "sound.music.blue_archive_music.theme_209",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_209",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_21": {
         "subtitle": "sound.music.blue_archive_music.theme_21",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_21",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_210": {
+        "subtitle": "sound.music.blue_archive_music.theme_210",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_210",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_212": {
+        "subtitle": "sound.music.blue_archive_music.theme_212",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_212",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_214": {
+        "subtitle": "sound.music.blue_archive_music.theme_214",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_214",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_215": {
+        "subtitle": "sound.music.blue_archive_music.theme_215",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_215",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_216": {
+        "subtitle": "sound.music.blue_archive_music.theme_216",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_216",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_217": {
+        "subtitle": "sound.music.blue_archive_music.theme_217",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_217",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_218": {
+        "subtitle": "sound.music.blue_archive_music.theme_218",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_218",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_219": {
+        "subtitle": "sound.music.blue_archive_music.theme_219",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_219",
                 "stream": true
             }
         ]
@@ -206,11 +1358,191 @@
             }
         ]
     },
+    "music.theme_220": {
+        "subtitle": "sound.music.blue_archive_music.theme_220",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_220",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_221": {
+        "subtitle": "sound.music.blue_archive_music.theme_221",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_221",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_222": {
+        "subtitle": "sound.music.blue_archive_music.theme_222",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_222",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_223": {
+        "subtitle": "sound.music.blue_archive_music.theme_223",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_223",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_224": {
+        "subtitle": "sound.music.blue_archive_music.theme_224",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_224",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_225": {
+        "subtitle": "sound.music.blue_archive_music.theme_225",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_225",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_226": {
+        "subtitle": "sound.music.blue_archive_music.theme_226",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_226",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_227": {
+        "subtitle": "sound.music.blue_archive_music.theme_227",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_227",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_227_title": {
+        "subtitle": "sound.music.blue_archive_music.theme_227_title",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_227_title",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_228": {
+        "subtitle": "sound.music.blue_archive_music.theme_228",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_228",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_229": {
+        "subtitle": "sound.music.blue_archive_music.theme_229",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_229",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_23": {
         "subtitle": "sound.music.blue_archive_music.theme_23",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_23",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_230": {
+        "subtitle": "sound.music.blue_archive_music.theme_230",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_230",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_231": {
+        "subtitle": "sound.music.blue_archive_music.theme_231",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_231",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_232": {
+        "subtitle": "sound.music.blue_archive_music.theme_232",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_232",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_233": {
+        "subtitle": "sound.music.blue_archive_music.theme_233",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_233",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_234": {
+        "subtitle": "sound.music.blue_archive_music.theme_234",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_234",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_235": {
+        "subtitle": "sound.music.blue_archive_music.theme_235",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_235",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_236": {
+        "subtitle": "sound.music.blue_archive_music.theme_236",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_236",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_237": {
+        "subtitle": "sound.music.blue_archive_music.theme_237",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_237",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_239": {
+        "subtitle": "sound.music.blue_archive_music.theme_239",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_239",
                 "stream": true
             }
         ]
@@ -224,11 +1556,92 @@
             }
         ]
     },
-    "music.theme_24_8bit": {
-        "subtitle": "sound.music.blue_archive_music.theme_24_8bit",
+    "music.theme_240": {
+        "subtitle": "sound.music.blue_archive_music.theme_240",
         "sounds": [
             {
-                "name": "blue_archive_music:music/theme_24_8bit",
+                "name": "blue_archive_music:music/theme_240",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_241": {
+        "subtitle": "sound.music.blue_archive_music.theme_241",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_241",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_242": {
+        "subtitle": "sound.music.blue_archive_music.theme_242",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_242",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_243": {
+        "subtitle": "sound.music.blue_archive_music.theme_243",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_243",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_244": {
+        "subtitle": "sound.music.blue_archive_music.theme_244",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_244",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_245": {
+        "subtitle": "sound.music.blue_archive_music.theme_245",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_245",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_246": {
+        "subtitle": "sound.music.blue_archive_music.theme_246",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_246",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_247": {
+        "subtitle": "sound.music.blue_archive_music.theme_247",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_247",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_248": {
+        "subtitle": "sound.music.blue_archive_music.theme_248",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_248",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_249": {
+        "subtitle": "sound.music.blue_archive_music.theme_249",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_249",
                 "stream": true
             }
         ]
@@ -269,11 +1682,173 @@
             }
         ]
     },
+    "music.theme_250": {
+        "subtitle": "sound.music.blue_archive_music.theme_250",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_250",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_251": {
+        "subtitle": "sound.music.blue_archive_music.theme_251",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_251",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_252": {
+        "subtitle": "sound.music.blue_archive_music.theme_252",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_252",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_253": {
+        "subtitle": "sound.music.blue_archive_music.theme_253",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_253",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_254": {
+        "subtitle": "sound.music.blue_archive_music.theme_254",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_254",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_255": {
+        "subtitle": "sound.music.blue_archive_music.theme_255",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_255",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_256": {
+        "subtitle": "sound.music.blue_archive_music.theme_256",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_256",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_257": {
+        "subtitle": "sound.music.blue_archive_music.theme_257",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_257",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_258": {
+        "subtitle": "sound.music.blue_archive_music.theme_258",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_258",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_26": {
         "subtitle": "sound.music.blue_archive_music.theme_26",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_26",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_261": {
+        "subtitle": "sound.music.blue_archive_music.theme_261",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_261",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_262": {
+        "subtitle": "sound.music.blue_archive_music.theme_262",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_262",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_263": {
+        "subtitle": "sound.music.blue_archive_music.theme_263",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_263",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_264": {
+        "subtitle": "sound.music.blue_archive_music.theme_264",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_264",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_265": {
+        "subtitle": "sound.music.blue_archive_music.theme_265",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_265",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_266": {
+        "subtitle": "sound.music.blue_archive_music.theme_266",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_266",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_267": {
+        "subtitle": "sound.music.blue_archive_music.theme_267",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_267",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_268": {
+        "subtitle": "sound.music.blue_archive_music.theme_268",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_268",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_269_title": {
+        "subtitle": "sound.music.blue_archive_music.theme_269_title",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_269_title",
                 "stream": true
             }
         ]
@@ -287,11 +1862,146 @@
             }
         ]
     },
+    "music.theme_271_title": {
+        "subtitle": "sound.music.blue_archive_music.theme_271_title",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_271_title",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_274": {
+        "subtitle": "sound.music.blue_archive_music.theme_274",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_274",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_275": {
+        "subtitle": "sound.music.blue_archive_music.theme_275",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_275",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_276": {
+        "subtitle": "sound.music.blue_archive_music.theme_276",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_276",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_279": {
+        "subtitle": "sound.music.blue_archive_music.theme_279",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_279",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_28": {
         "subtitle": "sound.music.blue_archive_music.theme_28",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_28",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_280": {
+        "subtitle": "sound.music.blue_archive_music.theme_280",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_280",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_281": {
+        "subtitle": "sound.music.blue_archive_music.theme_281",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_281",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_282": {
+        "subtitle": "sound.music.blue_archive_music.theme_282",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_282",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_283": {
+        "subtitle": "sound.music.blue_archive_music.theme_283",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_283",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_284": {
+        "subtitle": "sound.music.blue_archive_music.theme_284",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_284",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_285": {
+        "subtitle": "sound.music.blue_archive_music.theme_285",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_285",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_286": {
+        "subtitle": "sound.music.blue_archive_music.theme_286",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_286",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_287": {
+        "subtitle": "sound.music.blue_archive_music.theme_287",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_287",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_288": {
+        "subtitle": "sound.music.blue_archive_music.theme_288",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_288",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_289": {
+        "subtitle": "sound.music.blue_archive_music.theme_289",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_289",
                 "stream": true
             }
         ]
@@ -305,11 +2015,182 @@
             }
         ]
     },
+    "music.theme_291": {
+        "subtitle": "sound.music.blue_archive_music.theme_291",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_291",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_292": {
+        "subtitle": "sound.music.blue_archive_music.theme_292",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_292",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_293": {
+        "subtitle": "sound.music.blue_archive_music.theme_293",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_293",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_294": {
+        "subtitle": "sound.music.blue_archive_music.theme_294",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_294",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_295": {
+        "subtitle": "sound.music.blue_archive_music.theme_295",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_295",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_296": {
+        "subtitle": "sound.music.blue_archive_music.theme_296",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_296",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_297": {
+        "subtitle": "sound.music.blue_archive_music.theme_297",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_297",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_297_inst2": {
+        "subtitle": "sound.music.blue_archive_music.theme_297_inst2",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_297_inst2",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_298": {
+        "subtitle": "sound.music.blue_archive_music.theme_298",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_298",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_299": {
+        "subtitle": "sound.music.blue_archive_music.theme_299",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_299",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_30": {
         "subtitle": "sound.music.blue_archive_music.theme_30",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_30",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_300": {
+        "subtitle": "sound.music.blue_archive_music.theme_300",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_300",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_302": {
+        "subtitle": "sound.music.blue_archive_music.theme_302",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_302",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_303": {
+        "subtitle": "sound.music.blue_archive_music.theme_303",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_303",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_304": {
+        "subtitle": "sound.music.blue_archive_music.theme_304",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_304",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_305": {
+        "subtitle": "sound.music.blue_archive_music.theme_305",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_305",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_306": {
+        "subtitle": "sound.music.blue_archive_music.theme_306",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_306",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_307": {
+        "subtitle": "sound.music.blue_archive_music.theme_307",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_307",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_308": {
+        "subtitle": "sound.music.blue_archive_music.theme_308",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_308",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_309": {
+        "subtitle": "sound.music.blue_archive_music.theme_309",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_309",
                 "stream": true
             }
         ]
@@ -323,11 +2204,200 @@
             }
         ]
     },
+    "music.theme_310": {
+        "subtitle": "sound.music.blue_archive_music.theme_310",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_310",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_311": {
+        "subtitle": "sound.music.blue_archive_music.theme_311",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_311",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_312": {
+        "subtitle": "sound.music.blue_archive_music.theme_312",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_312",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_313": {
+        "subtitle": "sound.music.blue_archive_music.theme_313",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_313",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_314_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_314_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_314_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_314_short2": {
+        "subtitle": "sound.music.blue_archive_music.theme_314_short2",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_314_short2",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_316": {
+        "subtitle": "sound.music.blue_archive_music.theme_316",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_316",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_316_light": {
+        "subtitle": "sound.music.blue_archive_music.theme_316_light",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_316_light",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_316_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_316_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_316_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_317": {
+        "subtitle": "sound.music.blue_archive_music.theme_317",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_317",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_318": {
+        "subtitle": "sound.music.blue_archive_music.theme_318",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_318",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_319": {
+        "subtitle": "sound.music.blue_archive_music.theme_319",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_319",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_32": {
         "subtitle": "sound.music.blue_archive_music.theme_32",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_32",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_320": {
+        "subtitle": "sound.music.blue_archive_music.theme_320",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_320",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_321": {
+        "subtitle": "sound.music.blue_archive_music.theme_321",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_321",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_322": {
+        "subtitle": "sound.music.blue_archive_music.theme_322",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_322",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_323": {
+        "subtitle": "sound.music.blue_archive_music.theme_323",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_323",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_324": {
+        "subtitle": "sound.music.blue_archive_music.theme_324",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_324",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_326": {
+        "subtitle": "sound.music.blue_archive_music.theme_326",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_326",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_327": {
+        "subtitle": "sound.music.blue_archive_music.theme_327",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_327",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_328": {
+        "subtitle": "sound.music.blue_archive_music.theme_328",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_328",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_329": {
+        "subtitle": "sound.music.blue_archive_music.theme_329",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_329",
                 "stream": true
             }
         ]
@@ -341,11 +2411,137 @@
             }
         ]
     },
+    "music.theme_330": {
+        "subtitle": "sound.music.blue_archive_music.theme_330",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_330",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_331": {
+        "subtitle": "sound.music.blue_archive_music.theme_331",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_331",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_332": {
+        "subtitle": "sound.music.blue_archive_music.theme_332",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_332",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_333": {
+        "subtitle": "sound.music.blue_archive_music.theme_333",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_333",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_334": {
+        "subtitle": "sound.music.blue_archive_music.theme_334",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_334",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_337": {
+        "subtitle": "sound.music.blue_archive_music.theme_337",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_337",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_338": {
+        "subtitle": "sound.music.blue_archive_music.theme_338",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_338",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_339": {
+        "subtitle": "sound.music.blue_archive_music.theme_339",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_339",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_34": {
         "subtitle": "sound.music.blue_archive_music.theme_34",
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_34",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_340": {
+        "subtitle": "sound.music.blue_archive_music.theme_340",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_340",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_341": {
+        "subtitle": "sound.music.blue_archive_music.theme_341",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_341",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_342": {
+        "subtitle": "sound.music.blue_archive_music.theme_342",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_342",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_343": {
+        "subtitle": "sound.music.blue_archive_music.theme_343",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_343",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_343_chorus": {
+        "subtitle": "sound.music.blue_archive_music.theme_343_chorus",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_343_chorus",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_343_verse": {
+        "subtitle": "sound.music.blue_archive_music.theme_343_verse",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_343_verse",
                 "stream": true
             }
         ]
@@ -364,6 +2560,15 @@
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_35",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_352": {
+        "subtitle": "sound.music.blue_archive_music.theme_352",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_352",
                 "stream": true
             }
         ]
@@ -427,6 +2632,24 @@
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_42",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_42_short": {
+        "subtitle": "sound.music.blue_archive_music.theme_42_short",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_42_short",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_42_title": {
+        "subtitle": "sound.music.blue_archive_music.theme_42_title",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_42_title",
                 "stream": true
             }
         ]
@@ -746,6 +2969,15 @@
             }
         ]
     },
+    "music.theme_72_8bit": {
+        "subtitle": "sound.music.blue_archive_music.theme_72_8bit",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_72_8bit",
+                "stream": true
+            }
+        ]
+    },
     "music.theme_73": {
         "subtitle": "sound.music.blue_archive_music.theme_73",
         "sounds": [
@@ -841,6 +3073,15 @@
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_83",
+                "stream": true
+            }
+        ]
+    },
+    "music.theme_83_8bit": {
+        "subtitle": "sound.music.blue_archive_music.theme_83_8bit",
+        "sounds": [
+            {
+                "name": "blue_archive_music:music/theme_83_8bit",
                 "stream": true
             }
         ]
@@ -1003,15 +3244,6 @@
         "sounds": [
             {
                 "name": "blue_archive_music:music/theme_99",
-                "stream": true
-            }
-        ]
-    },
-    "music.theme_100": {
-        "subtitle": "sound.music.blue_archive_music.theme_100",
-        "sounds": [
-            {
-                "name": "blue_archive_music:music/theme_100",
                 "stream": true
             }
         ]
