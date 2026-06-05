@@ -17,7 +17,7 @@ public class BAModSoundEvents {
 
     static {
         for (String id :  CommonVariable.BlueArchiveMusicIds) {
-            SoundEvent soundEvent = registerSound("music_disc." + id);
+            SoundEvent soundEvent = registerSound("music." + id);
             SOUND_EVENTS.put(id, soundEvent);
         }
     }

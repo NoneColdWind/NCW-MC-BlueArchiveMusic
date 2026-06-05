@@ -4,5 +4,5 @@
         "translate": "item.blue_archive_music.theme_95.desc"
     },
     "length_in_seconds": 115.0,
-    "sound_event": "blue_archive_music:music_disc.theme_95"
+    "sound_event": "blue_archive_music:music.theme_95"
 }

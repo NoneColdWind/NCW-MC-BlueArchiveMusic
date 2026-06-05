@@ -13,7 +13,7 @@ def gen_jukebox_songs():
                 "translate": f"item.{NAME_SPACE}.{key}.desc"
             },
             "length_in_seconds": float(str(data[key]["duration"]) + ".0"),
-            "sound_event": f"{NAME_SPACE}:music_disc.{key}"
+            "sound_event": f"{NAME_SPACE}:music.{key}"
         }
         with open(f"{path}\\{key}.json", "w+") as f:
             json.dump(jukebox_song, f, indent=4)

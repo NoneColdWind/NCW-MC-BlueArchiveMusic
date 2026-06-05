@@ -8,8 +8,8 @@ public class BAMusicDataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
 		FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
-		pack.addProvider(ModChineseLangProvider::new);
-		pack.addProvider(ModEnglishLangProvider::new);
+		pack.addProvider(ModZhCnLangProvider::new);
+		pack.addProvider(ModEnUsLangProvider::new);
 		pack.addProvider(ModItemTagProvider::new);
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModRecipeProvider::new);

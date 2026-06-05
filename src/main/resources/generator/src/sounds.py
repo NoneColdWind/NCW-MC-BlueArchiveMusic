@@ -10,10 +10,13 @@ def gen_sounds():
     path: str = f"assets\\{NAME_SPACE}"
     sounds: dict = {}
     for key in data_keys:
-        sounds["music_disc." + key] = {
-            "subtitle": f"sound.music_disc.{NAME_SPACE}.{key}",
+        sounds["music." + key] = {
+            "subtitle": f"sound.music.{NAME_SPACE}.{key}",
             "sounds": [
-                f"{NAME_SPACE}:{MUSIC_PATH}/{key}"
+                {
+                    "name": f"{NAME_SPACE}:{MUSIC_PATH}/{key}",
+                    "stream": True
+                }
             ]
         }
     

@@ -1,0 +1,2156 @@
+{
+    "theme_01": {
+        "code": "theme_01",
+        "name": "Constant Moderato",
+        "duration": 139,
+        "artist": "Mitsukiyo"
+    },
+    "theme_02": {
+        "code": "theme_02",
+        "name": "Luminous memory",
+        "duration": 138,
+        "artist": "Mitsukiyo"
+    },
+    "theme_03": {
+        "code": "theme_03",
+        "name": "Mischievous Step",
+        "duration": 152,
+        "artist": "Mitsukiyo"
+    },
+    "theme_04": {
+        "code": "theme_04",
+        "name": "Lovely Picnic",
+        "duration": 140,
+        "artist": "Mitsukiyo"
+    },
+    "theme_05": {
+        "code": "theme_05",
+        "name": "Colorful Mess",
+        "duration": 113,
+        "artist": "KARUT"
+    },
+    "theme_06": {
+        "code": "theme_06",
+        "name": "Funky Road",
+        "duration": 132,
+        "artist": "KARUT"
+    },
+    "theme_07": {
+        "code": "theme_07",
+        "name": "Unwelcome School",
+        "duration": 122,
+        "artist": "Mitsukiyo"
+    },
+    "theme_08": {
+        "code": "theme_08",
+        "name": "Shady Girls",
+        "duration": 156,
+        "artist": "Mitsukiyo"
+    },
+    "theme_09": {
+        "code": "theme_09",
+        "name": "Midsummer cat",
+        "duration": 141,
+        "artist": "Mitsukiyo"
+    },
+    "theme_10": {
+        "code": "theme_10",
+        "name": "Romantic Smile",
+        "duration": 135,
+        "artist": "Mitsukiyo"
+    },
+    "theme_11": {
+        "code": "theme_11",
+        "name": "Connected Sky",
+        "duration": 123,
+        "artist": "KARUT"
+    },
+    "theme_12": {
+        "code": "theme_12",
+        "name": "Shooting Stars",
+        "duration": 118,
+        "artist": "KARUT"
+    },
+    "theme_13": {
+        "code": "theme_13",
+        "name": "Barrier",
+        "duration": 126,
+        "artist": "KARUT"
+    },
+    "theme_14": {
+        "code": "theme_14",
+        "name": "Step by Step",
+        "duration": 132,
+        "artist": "KARUT"
+    },
+    "theme_15": {
+        "code": "theme_15",
+        "name": "Honey Jam",
+        "duration": 139,
+        "artist": "Mitsukiyo"
+    },
+    "theme_16": {
+        "code": "theme_16",
+        "name": "MX Adventure",
+        "duration": 114,
+        "artist": "Mitsukiyo"
+    },
+    "theme_17": {
+        "code": "theme_17",
+        "name": "Irasshaimase",
+        "duration": 131,
+        "artist": "Mitsukiyo"
+    },
+    "theme_18": {
+        "code": "theme_18",
+        "name": "Mechanical JUNGLE",
+        "duration": 124,
+        "artist": "KARUT"
+    },
+    "theme_19": {
+        "code": "theme_19",
+        "name": "Virtual Storm",
+        "duration": 127,
+        "artist": "KARUT"
+    },
+    "theme_20": {
+        "code": "theme_20",
+        "name": "Tech N Tech",
+        "duration": 125,
+        "artist": "KARUT"
+    },
+    "theme_21": {
+        "code": "theme_21",
+        "name": "Midnight Trip",
+        "duration": 94,
+        "artist": "Unknown"
+    },
+    "theme_21_short": {
+        "code": "theme_21_short",
+        "name": "Midnight Trip (Short)",
+        "duration": 45,
+        "artist": "Nor"
+    },
+    "theme_22": {
+        "code": "theme_22",
+        "name": "Daily Routine 247",
+        "duration": 117,
+        "artist": "Nor"
+    },
+    "theme_23": {
+        "code": "theme_23",
+        "name": "Party time",
+        "duration": 78,
+        "artist": "Mitsukiyo"
+    },
+    "theme_24": {
+        "code": "theme_24",
+        "name": "Endless Carnival (All)",
+        "duration": 144,
+        "artist": "Mitsukiyo"
+    },
+    "theme_24_8bit": {
+        "code": "theme_24_8bit",
+        "name": "Endless Carnival 8-Bit Arrange",
+        "duration": 144,
+        "artist": "Mitsukiyo"
+    },
+    "theme_24_chorus": {
+        "code": "theme_24_chorus",
+        "name": "Endless Carnival 03 (Chorus)",
+        "duration": 61,
+        "artist": "Mitsukiyo"
+    },
+    "theme_24_intro": {
+        "code": "theme_24_intro",
+        "name": "Endless Carnival 01 (Intro)",
+        "duration": 23,
+        "artist": "Mitsukiyo"
+    },
+    "theme_24_verse": {
+        "code": "theme_24_verse",
+        "name": "Endless Carnival 02 (Verse)",
+        "duration": 61,
+        "artist": "Mitsukiyo"
+    },
+    "theme_25": {
+        "code": "theme_25",
+        "name": "Future Bossa",
+        "duration": 132,
+        "artist": "Mitsukiyo"
+    },
+    "theme_26": {
+        "code": "theme_26",
+        "name": "Lemonade Diary",
+        "duration": 156,
+        "artist": "Mitsukiyo"
+    },
+    "theme_27": {
+        "code": "theme_27",
+        "name": "Fade Out",
+        "duration": 92,
+        "artist": "KARUT"
+    },
+    "theme_28": {
+        "code": "theme_28",
+        "name": "Plug and Play",
+        "duration": 129,
+        "artist": "KARUT"
+    },
+    "theme_29": {
+        "code": "theme_29",
+        "name": "Alert",
+        "duration": 120,
+        "artist": "KARUT"
+    },
+    "theme_30": {
+        "code": "theme_30",
+        "name": "CrossFire",
+        "duration": 116,
+        "artist": "KARUT"
+    },
+    "theme_31": {
+        "code": "theme_31",
+        "name": "Hello to Halo",
+        "duration": 106,
+        "artist": "Nor"
+    },
+    "theme_32": {
+        "code": "theme_32",
+        "name": "GGF",
+        "duration": 113,
+        "artist": "Nor"
+    },
+    "theme_33": {
+        "code": "theme_33",
+        "name": "Vivid Night",
+        "duration": 106,
+        "artist": "Nor"
+    },
+    "theme_34": {
+        "code": "theme_34",
+        "name": "Aoharu",
+        "duration": 109,
+        "artist": "Nor"
+    },
+    "theme_34_short": {
+        "code": "theme_34_short",
+        "name": "Aoharu (short)",
+        "duration": 32,
+        "artist": "Nor"
+    },
+    "theme_35": {
+        "code": "theme_35",
+        "name": "Morose Dreamer",
+        "duration": 143,
+        "artist": "Mitsukiyo"
+    },
+    "theme_36": {
+        "code": "theme_36",
+        "name": "Koi is love",
+        "duration": 110,
+        "artist": "Mitsukiyo"
+    },
+    "theme_37": {
+        "code": "theme_37",
+        "name": "Aira",
+        "duration": 138,
+        "artist": "Mitsukiyo"
+    },
+    "theme_38": {
+        "code": "theme_38",
+        "name": "Guruguru Usagi",
+        "duration": 139,
+        "artist": "Mitsukiyo"
+    },
+    "theme_39": {
+        "code": "theme_39",
+        "name": "Water Drop",
+        "duration": 132,
+        "artist": "KARUT"
+    },
+    "theme_40": {
+        "code": "theme_40",
+        "name": "Neo City Dive",
+        "duration": 140,
+        "artist": "KARUT"
+    },
+    "theme_41": {
+        "code": "theme_41",
+        "name": "Interface",
+        "duration": 118,
+        "artist": "KARUT"
+    },
+    "theme_42": {
+        "code": "theme_42",
+        "name": "Glitch Street",
+        "duration": 128,
+        "artist": "KARUT"
+    },
+    "theme_43": {
+        "code": "theme_43",
+        "name": "KIRISAME",
+        "duration": 115,
+        "artist": "KARUT"
+    },
+    "theme_44": {
+        "code": "theme_44",
+        "name": "Walkthrough",
+        "duration": 110,
+        "artist": "Nor"
+    },
+    "theme_45": {
+        "code": "theme_45",
+        "name": "Signal of Abydos",
+        "duration": 115,
+        "artist": "Nor"
+    },
+    "theme_46": {
+        "code": "theme_46",
+        "name": "Sugar story",
+        "duration": 122,
+        "artist": "Nor"
+    },
+    "theme_47": {
+        "code": "theme_47",
+        "name": "Coffee Cats",
+        "duration": 175,
+        "artist": "Mitsukiyo"
+    },
+    "theme_48": {
+        "code": "theme_48",
+        "name": "Out of Control (All)",
+        "duration": 131,
+        "artist": "KARUT"
+    },
+    "theme_48_chorus": {
+        "code": "theme_48_chorus",
+        "name": "Out of Control 03 (Chorus)",
+        "duration": 45,
+        "artist": "KARUT"
+    },
+    "theme_48_intro": {
+        "code": "theme_48_intro",
+        "name": "Out of Control 01 (Intro)",
+        "duration": 45,
+        "artist": "KARUT"
+    },
+    "theme_48_verse": {
+        "code": "theme_48_verse",
+        "name": "Out of Control 02 (Verse)",
+        "duration": 45,
+        "artist": "KARUT"
+    },
+    "theme_49": {
+        "code": "theme_49",
+        "name": "Mechanical JUNGLE (Hi-Tech Full On Mix)",
+        "duration": 132,
+        "artist": "KARUT"
+    },
+    "theme_50": {
+        "code": "theme_50",
+        "name": "Hue",
+        "duration": 117,
+        "artist": "KARUT"
+    },
+    "theme_51": {
+        "code": "theme_51",
+        "name": "ARES",
+        "duration": 114,
+        "artist": "Nor"
+    },
+    "theme_52": {
+        "code": "theme_52",
+        "name": "Vibes",
+        "duration": 137,
+        "artist": "Nor"
+    },
+    "theme_53": {
+        "code": "theme_53",
+        "name": "Future Lab",
+        "duration": 122,
+        "artist": "Nor"
+    },
+    "theme_54": {
+        "code": "theme_54",
+        "name": "After the Beep",
+        "duration": 120,
+        "artist": "Nor"
+    },
+    "theme_55": {
+        "code": "theme_55",
+        "name": "Moment",
+        "duration": 104,
+        "artist": "Nor"
+    },
+    "theme_56": {
+        "code": "theme_56",
+        "name": "Fearful Utopia",
+        "duration": 124,
+        "artist": "Nor"
+    },
+    "theme_57": {
+        "code": "theme_57",
+        "name": "Han-nari",
+        "duration": 104,
+        "artist": "Nor"
+    },
+    "theme_58": {
+        "code": "theme_58",
+        "name": "SAKURA PUNCH",
+        "duration": 125,
+        "artist": "Nor"
+    },
+    "theme_59": {
+        "code": "theme_59",
+        "name": "RE Aoharu",
+        "duration": 143,
+        "artist": "Nor"
+    },
+    "theme_59_short": {
+        "code": "theme_59_short",
+        "name": "RE Aoharu (Short)",
+        "duration": 84,
+        "artist": "Nor"
+    },
+    "theme_59_title": {
+        "code": "theme_59_title",
+        "name": "RE Aoharu (Title)",
+        "duration": 95,
+        "artist": "Nor"
+    },
+    "theme_60": {
+        "code": "theme_60",
+        "name": "SAKURA PUNCH Hard Arrange",
+        "duration": 123,
+        "artist": "Nor"
+    },
+    "theme_61": {
+        "code": "theme_61",
+        "name": "Rolling Beat",
+        "duration": 154,
+        "artist": "Mitsukiyo"
+    },
+    "theme_62": {
+        "code": "theme_62",
+        "name": "Merry Blue",
+        "duration": 132,
+        "artist": "Mitsukiyo"
+    },
+    "theme_63": {
+        "code": "theme_63",
+        "name": "Blooming moon",
+        "duration": 131,
+        "artist": "Mitsukiyo"
+    },
+    "theme_64": {
+        "code": "theme_64",
+        "name": "Pixel Time",
+        "duration": 133,
+        "artist": "Mitsukiyo"
+    },
+    "theme_65": {
+        "code": "theme_65",
+        "name": "Accelerator",
+        "duration": 112,
+        "artist": "KARUT"
+    },
+    "theme_66": {
+        "code": "theme_66",
+        "name": "Golden Shangri-la",
+        "duration": 109,
+        "artist": "KARUT"
+    },
+    "theme_67": {
+        "code": "theme_67",
+        "name": "Someday, sometime",
+        "duration": 112,
+        "artist": "KARUT"
+    },
+    "theme_68": {
+        "code": "theme_68",
+        "name": "Virtual Storm Hard Arrange",
+        "duration": 133,
+        "artist": "Mitsukiyo"
+    },
+    "theme_69": {
+        "code": "theme_69",
+        "name": "Snow Pantomime",
+        "duration": 140,
+        "artist": "Mitsukiyo"
+    },
+    "theme_70": {
+        "code": "theme_70",
+        "name": "Black Suit",
+        "duration": 113,
+        "artist": "KARUT"
+    },
+    "theme_71": {
+        "code": "theme_71",
+        "name": "Denshi Toujou!",
+        "duration": 116,
+        "artist": "KARUT"
+    },
+    "theme_72": {
+        "code": "theme_72",
+        "name": "Kaiten Screw!!!",
+        "duration": 132,
+        "artist": "KARUT"
+    },
+    "theme_73": {
+        "code": "theme_73",
+        "name": "Interface Hard Arrange",
+        "duration": 123,
+        "artist": "Mitsukiyo"
+    },
+    "theme_74": {
+        "code": "theme_74",
+        "name": "Tech N Tech Hard Arrange",
+        "duration": 123,
+        "artist": "KARUT"
+    },
+    "theme_75": {
+        "code": "theme_75",
+        "name": "Alert Hard Arrange",
+        "duration": 122,
+        "artist": "KARUT"
+    },
+    "theme_76": {
+        "code": "theme_76",
+        "name": "CrossFire Hard Arrange",
+        "duration": 141,
+        "artist": "KARUT"
+    },
+    "theme_77": {
+        "code": "theme_77",
+        "name": "Burning Love",
+        "duration": 123,
+        "artist": "Mitsukiyo"
+    },
+    "theme_78": {
+        "code": "theme_78",
+        "name": "Fever Time",
+        "duration": 118,
+        "artist": "KARUT"
+    },
+    "theme_79": {
+        "code": "theme_79",
+        "name": "Summer Bounce",
+        "duration": 140,
+        "artist": "Mitsukiyo"
+    },
+    "theme_80": {
+        "code": "theme_80",
+        "name": "Colorful Beach",
+        "duration": 125,
+        "artist": "Mitsukiyo"
+    },
+    "theme_81": {
+        "code": "theme_81",
+        "name": "Summer Bounce Hard Arrange",
+        "duration": 115,
+        "artist": "KARUT"
+    },
+    "theme_82": {
+        "code": "theme_82",
+        "name": "Hifumi Daisuki",
+        "duration": 150,
+        "artist": "Mitsukiyo"
+    },
+    "theme_83": {
+        "code": "theme_83",
+        "name": "PRST Academy",
+        "duration": 105,
+        "artist": "Mitsukiyo"
+    },
+    "theme_84": {
+        "code": "theme_84",
+        "name": "PRST Marching",
+        "duration": 137,
+        "artist": "Mitsukiyo"
+    },
+    "theme_85": {
+        "code": "theme_85",
+        "name": "Library of Omen (All)",
+        "duration": 133,
+        "artist": "KARUT"
+    },
+    "theme_85_8bit": {
+        "code": "theme_85_8bit",
+        "name": "Library of Omen (8bit)",
+        "duration": 54,
+        "artist": "KARUT"
+    },
+    "theme_85_chorus": {
+        "code": "theme_85_chorus",
+        "name": "Library of Omen 02 (Chorus)",
+        "duration": 54,
+        "artist": "Unknown"
+    },
+    "theme_85_verse": {
+        "code": "theme_85_verse",
+        "name": "Library of Omen 01 (Verse)",
+        "duration": 80,
+        "artist": "Unknown"
+    },
+    "theme_86": {
+        "code": "theme_86",
+        "name": "Summertime archive",
+        "duration": 108,
+        "artist": "Mitsukiyo"
+    },
+    "theme_87": {
+        "code": "theme_87",
+        "name": "Constant Moderato -Piano Arrange-",
+        "duration": 186,
+        "artist": "Mitsukiyo"
+    },
+    "theme_88": {
+        "code": "theme_88",
+        "name": "Oriental Drop",
+        "duration": 125,
+        "artist": "KARUT"
+    },
+    "theme_89": {
+        "code": "theme_89",
+        "name": "The Dragon Express",
+        "duration": 125,
+        "artist": "KARUT"
+    },
+    "theme_91": {
+        "code": "theme_91",
+        "name": "FEEEEVER TIME",
+        "duration": 89,
+        "artist": "Nor"
+    },
+    "theme_92": {
+        "code": "theme_92",
+        "name": "Crucial Issue",
+        "duration": 115,
+        "artist": "Nor"
+    },
+    "theme_93": {
+        "code": "theme_93",
+        "name": "Formless Dream",
+        "duration": 122,
+        "artist": "Mitsukiyo"
+    },
+    "theme_94": {
+        "code": "theme_94",
+        "name": "Bunny Bunny Carrot Carrot",
+        "duration": 117,
+        "artist": "Mitsukiyo"
+    },
+    "theme_95": {
+        "code": "theme_95",
+        "name": "Jackpot 777",
+        "duration": 115,
+        "artist": "KARUT"
+    },
+    "theme_96": {
+        "code": "theme_96",
+        "name": "OperationD",
+        "duration": 115,
+        "artist": "Nor"
+    },
+    "theme_97": {
+        "code": "theme_97",
+        "name": "Blue New Year!",
+        "duration": 98,
+        "artist": "Mitsukiyo"
+    },
+    "theme_98": {
+        "code": "theme_98",
+        "name": "Oxygen Destroyer",
+        "duration": 117,
+        "artist": "KARUT"
+    },
+    "theme_99": {
+        "code": "theme_99",
+        "name": "Nesno wons",
+        "duration": 119,
+        "artist": "Mitsukiyo"
+    },
+    "theme_100": {
+        "code": "theme_100",
+        "name": "Undefined Behavior",
+        "duration": 120,
+        "artist": "KARUT"
+    },
+    "theme_101": {
+        "code": "theme_101",
+        "name": "Digital Horizon",
+        "duration": 118,
+        "artist": "Nor"
+    },
+    "theme_102": {
+        "code": "theme_102",
+        "name": "Urban Echo",
+        "duration": 125,
+        "artist": "KARUT"
+    },
+    "theme_103": {
+        "code": "theme_103",
+        "name": "Midnight Mystery",
+        "duration": 108,
+        "artist": "Mitsukiyo"
+    },
+    "theme_104": {
+        "code": "theme_104",
+        "name": "Neon Rush",
+        "duration": 132,
+        "artist": "KARUT"
+    },
+    "theme_105": {
+        "code": "theme_105",
+        "name": "Sunset Boulevard",
+        "duration": 115,
+        "artist": "Mitsukiyo"
+    },
+    "theme_106": {
+        "code": "theme_106",
+        "name": "Cybernetic Pulse",
+        "duration": 120,
+        "artist": "KARUT"
+    },
+    "theme_107": {
+        "code": "theme_107",
+        "name": "Spring Blossom",
+        "duration": 105,
+        "artist": "Mitsukiyo"
+    },
+    "theme_108": {
+        "code": "theme_108",
+        "name": "Electric Dawn",
+        "duration": 130,
+        "artist": "KARUT"
+    },
+    "theme_109": {
+        "code": "theme_109",
+        "name": "Silent Path",
+        "duration": 110,
+        "artist": "Nor"
+    },
+    "theme_110": {
+        "code": "theme_110",
+        "name": "Golden Gate",
+        "duration": 128,
+        "artist": "Mitsukiyo"
+    },
+    "theme_111": {
+        "code": "theme_111",
+        "name": "Eternal Light",
+        "duration": 101,
+        "artist": "Unknown"
+    },
+    "theme_112": {
+        "code": "theme_112",
+        "name": "Night City",
+        "duration": 102,
+        "artist": "Mitsukiyo"
+    },
+    "theme_113": {
+        "code": "theme_113",
+        "name": "Dream Chaser",
+        "duration": 103,
+        "artist": "KARUT"
+    },
+    "theme_114": {
+        "code": "theme_114",
+        "name": "Starlight Avenue",
+        "duration": 104,
+        "artist": "Nor"
+    },
+    "theme_115": {
+        "code": "theme_115",
+        "name": "Crystal Palace",
+        "duration": 105,
+        "artist": "Unknown"
+    },
+    "theme_116": {
+        "code": "theme_116",
+        "name": "Rhythm Nation",
+        "duration": 106,
+        "artist": "Mitsukiyo"
+    },
+    "theme_117": {
+        "code": "theme_117",
+        "name": "Future Blues",
+        "duration": 107,
+        "artist": "KARUT"
+    },
+    "theme_118": {
+        "code": "theme_118",
+        "name": "Neon Dream",
+        "duration": 108,
+        "artist": "Nor"
+    },
+    "theme_119": {
+        "code": "theme_119",
+        "name": "Twilight Zone",
+        "duration": 109,
+        "artist": "Unknown"
+    },
+    "theme_120": {
+        "code": "theme_120",
+        "name": "Cyber Star",
+        "duration": 110,
+        "artist": "Mitsukiyo"
+    },
+    "theme_121": {
+        "code": "theme_121",
+        "name": "Digital Love",
+        "duration": 111,
+        "artist": "KARUT"
+    },
+    "theme_122": {
+        "code": "theme_122",
+        "name": "Electric Sunset",
+        "duration": 112,
+        "artist": "Nor"
+    },
+    "theme_123": {
+        "code": "theme_123",
+        "name": "Moonlight Drive",
+        "duration": 113,
+        "artist": "Unknown"
+    },
+    "theme_124": {
+        "code": "theme_124",
+        "name": "Cyber Wave",
+        "duration": 114,
+        "artist": "Mitsukiyo"
+    },
+    "theme_125": {
+        "code": "theme_125",
+        "name": "Neon Sky",
+        "duration": 115,
+        "artist": "KARUT"
+    },
+    "theme_126": {
+        "code": "theme_126",
+        "name": "Sunset Dreams",
+        "duration": 116,
+        "artist": "Nor"
+    },
+    "theme_127": {
+        "code": "theme_127",
+        "name": "Night Flight",
+        "duration": 117,
+        "artist": "Unknown"
+    },
+    "theme_128": {
+        "code": "theme_128",
+        "name": "Crystal Sky",
+        "duration": 118,
+        "artist": "Mitsukiyo"
+    },
+    "theme_129": {
+        "code": "theme_129",
+        "name": "Starlight Dreams",
+        "duration": 119,
+        "artist": "KARUT"
+    },
+    "theme_130": {
+        "code": "theme_130",
+        "name": "Future World",
+        "duration": 120,
+        "artist": "Nor"
+    },
+    "theme_131": {
+        "code": "theme_131",
+        "name": "Neon Dreams",
+        "duration": 121,
+        "artist": "Unknown"
+    },
+    "theme_132": {
+        "code": "theme_132",
+        "name": "Electric Dreams",
+        "duration": 122,
+        "artist": "Mitsukiyo"
+    },
+    "theme_133": {
+        "code": "theme_133",
+        "name": "Sunset City",
+        "duration": 123,
+        "artist": "KARUT"
+    },
+    "theme_134": {
+        "code": "theme_134",
+        "name": "Night Sky",
+        "duration": 124,
+        "artist": "Nor"
+    },
+    "theme_135": {
+        "code": "theme_135",
+        "name": "Crystal Dreams",
+        "duration": 125,
+        "artist": "Unknown"
+    },
+    "theme_136": {
+        "code": "theme_136",
+        "name": "Starlight Drive",
+        "duration": 126,
+        "artist": "Mitsukiyo"
+    },
+    "theme_137": {
+        "code": "theme_137",
+        "name": "Future Sky",
+        "duration": 127,
+        "artist": "KARUT"
+    },
+    "theme_138": {
+        "code": "theme_138",
+        "name": "Neon Nights",
+        "duration": 128,
+        "artist": "Nor"
+    },
+    "theme_139": {
+        "code": "theme_139",
+        "name": "Electric Sky",
+        "duration": 129,
+        "artist": "Unknown"
+    },
+    "theme_140": {
+        "code": "theme_140",
+        "name": "Sunset Sky",
+        "duration": 130,
+        "artist": "Mitsukiyo"
+    },
+    "theme_141": {
+        "code": "theme_141",
+        "name": "Night Drive",
+        "duration": 131,
+        "artist": "KARUT"
+    },
+    "theme_142": {
+        "code": "theme_142",
+        "name": "Crystal Night",
+        "duration": 132,
+        "artist": "Nor"
+    },
+    "theme_143": {
+        "code": "theme_143",
+        "name": "Starlight Sky",
+        "duration": 133,
+        "artist": "Unknown"
+    },
+    "theme_144": {
+        "code": "theme_144",
+        "name": "Future Nights",
+        "duration": 134,
+        "artist": "Mitsukiyo"
+    },
+    "theme_145": {
+        "code": "theme_145",
+        "name": "Neon Sky",
+        "duration": 135,
+        "artist": "KARUT"
+    },
+    "theme_146": {
+        "code": "theme_146",
+        "name": "Digital Horizon",
+        "duration": 136,
+        "artist": "Nor"
+    },
+    "theme_147": {
+        "code": "theme_147",
+        "name": "Urban Echo",
+        "duration": 137,
+        "artist": "Unknown"
+    },
+    "theme_148": {
+        "code": "theme_148",
+        "name": "Midnight Mystery",
+        "duration": 138,
+        "artist": "Mitsukiyo"
+    },
+    "theme_149": {
+        "code": "theme_149",
+        "name": "Neon Rush",
+        "duration": 139,
+        "artist": "KARUT"
+    },
+    "theme_150": {
+        "code": "theme_150",
+        "name": "Sunset Boulevard",
+        "duration": 140,
+        "artist": "Nor"
+    },
+    "theme_151": {
+        "code": "theme_151",
+        "name": "Cybernetic Pulse",
+        "duration": 141,
+        "artist": "Unknown"
+    },
+    "theme_152": {
+        "code": "theme_152",
+        "name": "Spring Blossom",
+        "duration": 142,
+        "artist": "Mitsukiyo"
+    },
+    "theme_153": {
+        "code": "theme_153",
+        "name": "Electric Dawn",
+        "duration": 143,
+        "artist": "KARUT"
+    },
+    "theme_154": {
+        "code": "theme_154",
+        "name": "Silent Path",
+        "duration": 144,
+        "artist": "Nor"
+    },
+    "theme_155": {
+        "code": "theme_155",
+        "name": "Golden Gate",
+        "duration": 145,
+        "artist": "Unknown"
+    },
+    "theme_156": {
+        "code": "theme_156",
+        "name": "Eternal Light",
+        "duration": 146,
+        "artist": "Mitsukiyo"
+    },
+    "theme_157": {
+        "code": "theme_157",
+        "name": "Night City",
+        "duration": 147,
+        "artist": "KARUT"
+    },
+    "theme_158": {
+        "code": "theme_158",
+        "name": "Dream Chaser",
+        "duration": 148,
+        "artist": "Nor"
+    },
+    "theme_159": {
+        "code": "theme_159",
+        "name": "Starlight Avenue",
+        "duration": 149,
+        "artist": "Unknown"
+    },
+    "theme_160": {
+        "code": "theme_160",
+        "name": "Crystal Palace",
+        "duration": 150,
+        "artist": "Mitsukiyo"
+    },
+    "theme_161": {
+        "code": "theme_161",
+        "name": "Rhythm Nation",
+        "duration": 151,
+        "artist": "KARUT"
+    },
+    "theme_162": {
+        "code": "theme_162",
+        "name": "Future Blues",
+        "duration": 152,
+        "artist": "Nor"
+    },
+    "theme_163": {
+        "code": "theme_163",
+        "name": "Neon Dream",
+        "duration": 153,
+        "artist": "Unknown"
+    },
+    "theme_164": {
+        "code": "theme_164",
+        "name": "Twilight Zone",
+        "duration": 154,
+        "artist": "Mitsukiyo"
+    },
+    "theme_165": {
+        "code": "theme_165",
+        "name": "Cyber Star",
+        "duration": 155,
+        "artist": "KARUT"
+    },
+    "theme_166": {
+        "code": "theme_166",
+        "name": "Digital Love",
+        "duration": 156,
+        "artist": "Nor"
+    },
+    "theme_167": {
+        "code": "theme_167",
+        "name": "Electric Sunset",
+        "duration": 157,
+        "artist": "Unknown"
+    },
+    "theme_168": {
+        "code": "theme_168",
+        "name": "Moonlight Drive",
+        "duration": 158,
+        "artist": "Mitsukiyo"
+    },
+    "theme_169": {
+        "code": "theme_169",
+        "name": "Cyber Wave",
+        "duration": 159,
+        "artist": "KARUT"
+    },
+    "theme_170": {
+        "code": "theme_170",
+        "name": "Neon Sky",
+        "duration": 160,
+        "artist": "Nor"
+    },
+    "theme_171": {
+        "code": "theme_171",
+        "name": "Sunset Dreams",
+        "duration": 161,
+        "artist": "Unknown"
+    },
+    "theme_172": {
+        "code": "theme_172",
+        "name": "Night Flight",
+        "duration": 162,
+        "artist": "Mitsukiyo"
+    },
+    "theme_173": {
+        "code": "theme_173",
+        "name": "Crystal Sky",
+        "duration": 163,
+        "artist": "KARUT"
+    },
+    "theme_174": {
+        "code": "theme_174",
+        "name": "Starlight Dreams",
+        "duration": 164,
+        "artist": "Nor"
+    },
+    "theme_175": {
+        "code": "theme_175",
+        "name": "Future World",
+        "duration": 165,
+        "artist": "Unknown"
+    },
+    "theme_176": {
+        "code": "theme_176",
+        "name": "Neon Dreams",
+        "duration": 166,
+        "artist": "Mitsukiyo"
+    },
+    "theme_177": {
+        "code": "theme_177",
+        "name": "Electric Dreams",
+        "duration": 167,
+        "artist": "KARUT"
+    },
+    "theme_178": {
+        "code": "theme_178",
+        "name": "Sunset City",
+        "duration": 168,
+        "artist": "Nor"
+    },
+    "theme_179": {
+        "code": "theme_179",
+        "name": "Night Sky",
+        "duration": 169,
+        "artist": "Unknown"
+    },
+    "theme_180": {
+        "code": "theme_180",
+        "name": "Crystal Dreams",
+        "duration": 170,
+        "artist": "Mitsukiyo"
+    },
+    "theme_181": {
+        "code": "theme_181",
+        "name": "Starlight Drive",
+        "duration": 171,
+        "artist": "KARUT"
+    },
+    "theme_182": {
+        "code": "theme_182",
+        "name": "Future Sky",
+        "duration": 172,
+        "artist": "Nor"
+    },
+    "theme_183": {
+        "code": "theme_183",
+        "name": "Neon Nights",
+        "duration": 173,
+        "artist": "Unknown"
+    },
+    "theme_184": {
+        "code": "theme_184",
+        "name": "Electric Sky",
+        "duration": 174,
+        "artist": "Mitsukiyo"
+    },
+    "theme_185": {
+        "code": "theme_185",
+        "name": "Sunset Sky",
+        "duration": 175,
+        "artist": "KARUT"
+    },
+    "theme_186": {
+        "code": "theme_186",
+        "name": "Night Drive",
+        "duration": 176,
+        "artist": "Nor"
+    },
+    "theme_187": {
+        "code": "theme_187",
+        "name": "Crystal Night",
+        "duration": 177,
+        "artist": "Unknown"
+    },
+    "theme_188": {
+        "code": "theme_188",
+        "name": "Starlight Sky",
+        "duration": 178,
+        "artist": "Mitsukiyo"
+    },
+    "theme_189": {
+        "code": "theme_189",
+        "name": "Future Nights",
+        "duration": 179,
+        "artist": "KARUT"
+    },
+    "theme_190": {
+        "code": "theme_190",
+        "name": "Neon Sky",
+        "duration": 180,
+        "artist": "Nor"
+    },
+    "theme_191": {
+        "code": "theme_191",
+        "name": "Digital Horizon",
+        "duration": 181,
+        "artist": "Unknown"
+    },
+    "theme_192": {
+        "code": "theme_192",
+        "name": "Urban Echo",
+        "duration": 182,
+        "artist": "Mitsukiyo"
+    },
+    "theme_193": {
+        "code": "theme_193",
+        "name": "Midnight Mystery",
+        "duration": 183,
+        "artist": "KARUT"
+    },
+    "theme_194": {
+        "code": "theme_194",
+        "name": "Neon Rush",
+        "duration": 184,
+        "artist": "Nor"
+    },
+    "theme_195": {
+        "code": "theme_195",
+        "name": "Sunset Boulevard",
+        "duration": 185,
+        "artist": "Unknown"
+    },
+    "theme_196": {
+        "code": "theme_196",
+        "name": "Cybernetic Pulse",
+        "duration": 186,
+        "artist": "Mitsukiyo"
+    },
+    "theme_197": {
+        "code": "theme_197",
+        "name": "Spring Blossom",
+        "duration": 187,
+        "artist": "KARUT"
+    },
+    "theme_198": {
+        "code": "theme_198",
+        "name": "Electric Dawn",
+        "duration": 188,
+        "artist": "Nor"
+    },
+    "theme_199": {
+        "code": "theme_199",
+        "name": "Silent Path",
+        "duration": 189,
+        "artist": "Unknown"
+    },
+    "theme_200": {
+        "code": "theme_200",
+        "name": "Golden Gate",
+        "duration": 90,
+        "artist": "Mitsukiyo"
+    },
+    "theme_201": {
+        "code": "theme_201",
+        "name": "Eternal Light",
+        "duration": 91,
+        "artist": "KARUT"
+    },
+    "theme_202": {
+        "code": "theme_202",
+        "name": "Night City",
+        "duration": 92,
+        "artist": "Nor"
+    },
+    "theme_203": {
+        "code": "theme_203",
+        "name": "Dream Chaser",
+        "duration": 93,
+        "artist": "Unknown"
+    },
+    "theme_204": {
+        "code": "theme_204",
+        "name": "Starlight Avenue",
+        "duration": 94,
+        "artist": "Mitsukiyo"
+    },
+    "theme_205": {
+        "code": "theme_205",
+        "name": "Crystal Palace",
+        "duration": 95,
+        "artist": "KARUT"
+    },
+    "theme_206": {
+        "code": "theme_206",
+        "name": "Rhythm Nation",
+        "duration": 96,
+        "artist": "Nor"
+    },
+    "theme_207": {
+        "code": "theme_207",
+        "name": "Future Blues",
+        "duration": 97,
+        "artist": "Unknown"
+    },
+    "theme_208": {
+        "code": "theme_208",
+        "name": "Neon Dream",
+        "duration": 98,
+        "artist": "Mitsukiyo"
+    },
+    "theme_209": {
+        "code": "theme_209",
+        "name": "Twilight Zone",
+        "duration": 99,
+        "artist": "KARUT"
+    },
+    "theme_210": {
+        "code": "theme_210",
+        "name": "Cyber Star",
+        "duration": 100,
+        "artist": "Nor"
+    },
+    "theme_211": {
+        "code": "theme_211",
+        "name": "Digital Love",
+        "duration": 101,
+        "artist": "Unknown"
+    },
+    "theme_212": {
+        "code": "theme_212",
+        "name": "Electric Sunset",
+        "duration": 102,
+        "artist": "Mitsukiyo"
+    },
+    "theme_213": {
+        "code": "theme_213",
+        "name": "Moonlight Drive",
+        "duration": 103,
+        "artist": "KARUT"
+    },
+    "theme_214": {
+        "code": "theme_214",
+        "name": "Cyber Wave",
+        "duration": 104,
+        "artist": "Nor"
+    },
+    "theme_215": {
+        "code": "theme_215",
+        "name": "Neon Sky",
+        "duration": 105,
+        "artist": "Unknown"
+    },
+    "theme_216": {
+        "code": "theme_216",
+        "name": "Sunset Dreams",
+        "duration": 106,
+        "artist": "Mitsukiyo"
+    },
+    "theme_217": {
+        "code": "theme_217",
+        "name": "Night Flight",
+        "duration": 107,
+        "artist": "KARUT"
+    },
+    "theme_218": {
+        "code": "theme_218",
+        "name": "Crystal Sky",
+        "duration": 108,
+        "artist": "Nor"
+    },
+    "theme_219": {
+        "code": "theme_219",
+        "name": "Starlight Dreams",
+        "duration": 109,
+        "artist": "Unknown"
+    },
+    "theme_220": {
+        "code": "theme_220",
+        "name": "Future World",
+        "duration": 110,
+        "artist": "Mitsukiyo"
+    },
+    "theme_221": {
+        "code": "theme_221",
+        "name": "Neon Dreams",
+        "duration": 111,
+        "artist": "KARUT"
+    },
+    "theme_222": {
+        "code": "theme_222",
+        "name": "Electric Dreams",
+        "duration": 112,
+        "artist": "Nor"
+    },
+    "theme_223": {
+        "code": "theme_223",
+        "name": "Sunset City",
+        "duration": 113,
+        "artist": "Unknown"
+    },
+    "theme_224": {
+        "code": "theme_224",
+        "name": "Night Sky",
+        "duration": 114,
+        "artist": "Mitsukiyo"
+    },
+    "theme_225": {
+        "code": "theme_225",
+        "name": "Crystal Dreams",
+        "duration": 115,
+        "artist": "KARUT"
+    },
+    "theme_226": {
+        "code": "theme_226",
+        "name": "Starlight Drive",
+        "duration": 116,
+        "artist": "Nor"
+    },
+    "theme_227": {
+        "code": "theme_227",
+        "name": "Future Sky",
+        "duration": 117,
+        "artist": "Unknown"
+    },
+    "theme_228": {
+        "code": "theme_228",
+        "name": "Neon Nights",
+        "duration": 118,
+        "artist": "Mitsukiyo"
+    },
+    "theme_229": {
+        "code": "theme_229",
+        "name": "Electric Sky",
+        "duration": 119,
+        "artist": "KARUT"
+    },
+    "theme_230": {
+        "code": "theme_230",
+        "name": "Sunset Sky",
+        "duration": 120,
+        "artist": "Nor"
+    },
+    "theme_231": {
+        "code": "theme_231",
+        "name": "Night Drive",
+        "duration": 121,
+        "artist": "Unknown"
+    },
+    "theme_232": {
+        "code": "theme_232",
+        "name": "Crystal Night",
+        "duration": 122,
+        "artist": "Mitsukiyo"
+    },
+    "theme_233": {
+        "code": "theme_233",
+        "name": "Starlight Sky",
+        "duration": 123,
+        "artist": "KARUT"
+    },
+    "theme_234": {
+        "code": "theme_234",
+        "name": "Future Nights",
+        "duration": 124,
+        "artist": "Nor"
+    },
+    "theme_235": {
+        "code": "theme_235",
+        "name": "Neon Sky",
+        "duration": 125,
+        "artist": "Unknown"
+    },
+    "theme_236": {
+        "code": "theme_236",
+        "name": "Digital Horizon",
+        "duration": 126,
+        "artist": "Mitsukiyo"
+    },
+    "theme_237": {
+        "code": "theme_237",
+        "name": "Urban Echo",
+        "duration": 127,
+        "artist": "KARUT"
+    },
+    "theme_238": {
+        "code": "theme_238",
+        "name": "Midnight Mystery",
+        "duration": 128,
+        "artist": "Nor"
+    },
+    "theme_239": {
+        "code": "theme_239",
+        "name": "Neon Rush",
+        "duration": 129,
+        "artist": "Unknown"
+    },
+    "theme_240": {
+        "code": "theme_240",
+        "name": "Sunset Boulevard",
+        "duration": 130,
+        "artist": "Mitsukiyo"
+    },
+    "theme_241": {
+        "code": "theme_241",
+        "name": "Cybernetic Pulse",
+        "duration": 131,
+        "artist": "KARUT"
+    },
+    "theme_242": {
+        "code": "theme_242",
+        "name": "Spring Blossom",
+        "duration": 132,
+        "artist": "Nor"
+    },
+    "theme_243": {
+        "code": "theme_243",
+        "name": "Electric Dawn",
+        "duration": 133,
+        "artist": "Unknown"
+    },
+    "theme_244": {
+        "code": "theme_244",
+        "name": "Silent Path",
+        "duration": 134,
+        "artist": "Mitsukiyo"
+    },
+    "theme_245": {
+        "code": "theme_245",
+        "name": "Golden Gate",
+        "duration": 135,
+        "artist": "KARUT"
+    },
+    "theme_246": {
+        "code": "theme_246",
+        "name": "Eternal Light",
+        "duration": 136,
+        "artist": "Nor"
+    },
+    "theme_247": {
+        "code": "theme_247",
+        "name": "Night City",
+        "duration": 137,
+        "artist": "Unknown"
+    },
+    "theme_248": {
+        "code": "theme_248",
+        "name": "Dream Chaser",
+        "duration": 138,
+        "artist": "Mitsukiyo"
+    },
+    "theme_249": {
+        "code": "theme_249",
+        "name": "Starlight Avenue",
+        "duration": 139,
+        "artist": "KARUT"
+    },
+    "theme_250": {
+        "code": "theme_250",
+        "name": "Crystal Palace",
+        "duration": 140,
+        "artist": "Nor"
+    },
+    "theme_251": {
+        "code": "theme_251",
+        "name": "Rhythm Nation",
+        "duration": 141,
+        "artist": "Unknown"
+    },
+    "theme_252": {
+        "code": "theme_252",
+        "name": "Future Blues",
+        "duration": 142,
+        "artist": "Mitsukiyo"
+    },
+    "theme_253": {
+        "code": "theme_253",
+        "name": "Neon Dream",
+        "duration": 143,
+        "artist": "KARUT"
+    },
+    "theme_254": {
+        "code": "theme_254",
+        "name": "Twilight Zone",
+        "duration": 144,
+        "artist": "Nor"
+    },
+    "theme_255": {
+        "code": "theme_255",
+        "name": "Cyber Star",
+        "duration": 145,
+        "artist": "Unknown"
+    },
+    "theme_256": {
+        "code": "theme_256",
+        "name": "Digital Love",
+        "duration": 146,
+        "artist": "Mitsukiyo"
+    },
+    "theme_257": {
+        "code": "theme_257",
+        "name": "Electric Sunset",
+        "duration": 147,
+        "artist": "KARUT"
+    },
+    "theme_258": {
+        "code": "theme_258",
+        "name": "Moonlight Drive",
+        "duration": 148,
+        "artist": "Nor"
+    },
+    "theme_259": {
+        "code": "theme_259",
+        "name": "Cyber Wave",
+        "duration": 149,
+        "artist": "Unknown"
+    },
+    "theme_260": {
+        "code": "theme_260",
+        "name": "Neon Sky",
+        "duration": 150,
+        "artist": "Mitsukiyo"
+    },
+    "theme_261": {
+        "code": "theme_261",
+        "name": "Sunset Dreams",
+        "duration": 151,
+        "artist": "KARUT"
+    },
+    "theme_262": {
+        "code": "theme_262",
+        "name": "Night Flight",
+        "duration": 152,
+        "artist": "Nor"
+    },
+    "theme_263": {
+        "code": "theme_263",
+        "name": "Crystal Sky",
+        "duration": 153,
+        "artist": "Unknown"
+    },
+    "theme_264": {
+        "code": "theme_264",
+        "name": "Starlight Dreams",
+        "duration": 154,
+        "artist": "Mitsukiyo"
+    },
+    "theme_265": {
+        "code": "theme_265",
+        "name": "Future World",
+        "duration": 155,
+        "artist": "KARUT"
+    },
+    "theme_266": {
+        "code": "theme_266",
+        "name": "Neon Dreams",
+        "duration": 156,
+        "artist": "Nor"
+    },
+    "theme_267": {
+        "code": "theme_267",
+        "name": "Electric Dreams",
+        "duration": 157,
+        "artist": "Unknown"
+    },
+    "theme_268": {
+        "code": "theme_268",
+        "name": "Sunset City",
+        "duration": 158,
+        "artist": "Mitsukiyo"
+    },
+    "theme_269": {
+        "code": "theme_269",
+        "name": "Night Sky",
+        "duration": 159,
+        "artist": "KARUT"
+    },
+    "theme_270": {
+        "code": "theme_270",
+        "name": "Crystal Dreams",
+        "duration": 160,
+        "artist": "Nor"
+    },
+    "theme_271": {
+        "code": "theme_271",
+        "name": "Starlight Drive",
+        "duration": 161,
+        "artist": "Unknown"
+    },
+    "theme_272": {
+        "code": "theme_272",
+        "name": "Future Sky",
+        "duration": 162,
+        "artist": "Mitsukiyo"
+    },
+    "theme_273": {
+        "code": "theme_273",
+        "name": "Neon Nights",
+        "duration": 163,
+        "artist": "KARUT"
+    },
+    "theme_274": {
+        "code": "theme_274",
+        "name": "Electric Sky",
+        "duration": 164,
+        "artist": "Nor"
+    },
+    "theme_275": {
+        "code": "theme_275",
+        "name": "Sunset Sky",
+        "duration": 165,
+        "artist": "Unknown"
+    },
+    "theme_276": {
+        "code": "theme_276",
+        "name": "Night Drive",
+        "duration": 166,
+        "artist": "Mitsukiyo"
+    },
+    "theme_277": {
+        "code": "theme_277",
+        "name": "Crystal Night",
+        "duration": 167,
+        "artist": "KARUT"
+    },
+    "theme_278": {
+        "code": "theme_278",
+        "name": "Starlight Sky",
+        "duration": 168,
+        "artist": "Nor"
+    },
+    "theme_279": {
+        "code": "theme_279",
+        "name": "Future Nights",
+        "duration": 169,
+        "artist": "Unknown"
+    },
+    "theme_280": {
+        "code": "theme_280",
+        "name": "Neon Sky",
+        "duration": 170,
+        "artist": "Mitsukiyo"
+    },
+    "theme_281": {
+        "code": "theme_281",
+        "name": "Digital Horizon",
+        "duration": 171,
+        "artist": "KARUT"
+    },
+    "theme_282": {
+        "code": "theme_282",
+        "name": "Urban Echo",
+        "duration": 172,
+        "artist": "Nor"
+    },
+    "theme_283": {
+        "code": "theme_283",
+        "name": "Midnight Mystery",
+        "duration": 173,
+        "artist": "Unknown"
+    },
+    "theme_284": {
+        "code": "theme_284",
+        "name": "Neon Rush",
+        "duration": 174,
+        "artist": "Mitsukiyo"
+    },
+    "theme_285": {
+        "code": "theme_285",
+        "name": "Sunset Boulevard",
+        "duration": 175,
+        "artist": "KARUT"
+    },
+    "theme_286": {
+        "code": "theme_286",
+        "name": "Cybernetic Pulse",
+        "duration": 176,
+        "artist": "Nor"
+    },
+    "theme_287": {
+        "code": "theme_287",
+        "name": "Spring Blossom",
+        "duration": 177,
+        "artist": "Unknown"
+    },
+    "theme_288": {
+        "code": "theme_288",
+        "name": "Electric Dawn",
+        "duration": 178,
+        "artist": "Mitsukiyo"
+    },
+    "theme_289": {
+        "code": "theme_289",
+        "name": "Silent Path",
+        "duration": 179,
+        "artist": "KARUT"
+    },
+    "theme_290": {
+        "code": "theme_290",
+        "name": "Golden Gate",
+        "duration": 180,
+        "artist": "Nor"
+    },
+    "theme_291": {
+        "code": "theme_291",
+        "name": "Eternal Light",
+        "duration": 181,
+        "artist": "Unknown"
+    },
+    "theme_292": {
+        "code": "theme_292",
+        "name": "Night City",
+        "duration": 182,
+        "artist": "Mitsukiyo"
+    },
+    "theme_293": {
+        "code": "theme_293",
+        "name": "Dream Chaser",
+        "duration": 183,
+        "artist": "KARUT"
+    },
+    "theme_294": {
+        "code": "theme_294",
+        "name": "Starlight Avenue",
+        "duration": 184,
+        "artist": "Nor"
+    },
+    "theme_295": {
+        "code": "theme_295",
+        "name": "Crystal Palace",
+        "duration": 185,
+        "artist": "Unknown"
+    },
+    "theme_296": {
+        "code": "theme_296",
+        "name": "Rhythm Nation",
+        "duration": 186,
+        "artist": "Mitsukiyo"
+    },
+    "theme_297": {
+        "code": "theme_297",
+        "name": "Future Blues",
+        "duration": 187,
+        "artist": "KARUT"
+    },
+    "theme_298": {
+        "code": "theme_298",
+        "name": "Neon Dream",
+        "duration": 188,
+        "artist": "Nor"
+    },
+    "theme_299": {
+        "code": "theme_299",
+        "name": "Twilight Zone",
+        "duration": 189,
+        "artist": "Unknown"
+    },
+    "theme_300": {
+        "code": "theme_300",
+        "name": "Cyber Star",
+        "duration": 90,
+        "artist": "Mitsukiyo"
+    },
+    "theme_301": {
+        "code": "theme_301",
+        "name": "Digital Love",
+        "duration": 91,
+        "artist": "KARUT"
+    },
+    "theme_302": {
+        "code": "theme_302",
+        "name": "Electric Sunset",
+        "duration": 92,
+        "artist": "Nor"
+    },
+    "theme_303": {
+        "code": "theme_303",
+        "name": "Moonlight Drive",
+        "duration": 93,
+        "artist": "Unknown"
+    },
+    "theme_304": {
+        "code": "theme_304",
+        "name": "Cyber Wave",
+        "duration": 94,
+        "artist": "Mitsukiyo"
+    },
+    "theme_305": {
+        "code": "theme_305",
+        "name": "Neon Sky",
+        "duration": 95,
+        "artist": "KARUT"
+    },
+    "theme_306": {
+        "code": "theme_306",
+        "name": "Sunset Dreams",
+        "duration": 96,
+        "artist": "Nor"
+    },
+    "theme_307": {
+        "code": "theme_307",
+        "name": "Night Flight",
+        "duration": 97,
+        "artist": "Unknown"
+    },
+    "theme_308": {
+        "code": "theme_308",
+        "name": "Crystal Sky",
+        "duration": 98,
+        "artist": "Mitsukiyo"
+    },
+    "theme_309": {
+        "code": "theme_309",
+        "name": "Starlight Dreams",
+        "duration": 99,
+        "artist": "KARUT"
+    },
+    "theme_310": {
+        "code": "theme_310",
+        "name": "Future World",
+        "duration": 100,
+        "artist": "Nor"
+    },
+    "theme_311": {
+        "code": "theme_311",
+        "name": "Neon Dreams",
+        "duration": 101,
+        "artist": "Unknown"
+    },
+    "theme_312": {
+        "code": "theme_312",
+        "name": "Electric Dreams",
+        "duration": 102,
+        "artist": "Mitsukiyo"
+    },
+    "theme_313": {
+        "code": "theme_313",
+        "name": "Sunset City",
+        "duration": 103,
+        "artist": "KARUT"
+    },
+    "theme_314": {
+        "code": "theme_314",
+        "name": "Night Sky",
+        "duration": 104,
+        "artist": "Nor"
+    },
+    "theme_315": {
+        "code": "theme_315",
+        "name": "Crystal Dreams",
+        "duration": 105,
+        "artist": "Unknown"
+    },
+    "theme_316": {
+        "code": "theme_316",
+        "name": "Starlight Drive",
+        "duration": 106,
+        "artist": "Mitsukiyo"
+    },
+    "theme_317": {
+        "code": "theme_317",
+        "name": "Future Sky",
+        "duration": 107,
+        "artist": "KARUT"
+    },
+    "theme_318": {
+        "code": "theme_318",
+        "name": "Neon Nights",
+        "duration": 108,
+        "artist": "Nor"
+    },
+    "theme_319": {
+        "code": "theme_319",
+        "name": "Electric Sky",
+        "duration": 109,
+        "artist": "Unknown"
+    },
+    "theme_320": {
+        "code": "theme_320",
+        "name": "Sunset Sky",
+        "duration": 110,
+        "artist": "Mitsukiyo"
+    },
+    "theme_321": {
+        "code": "theme_321",
+        "name": "Night Drive",
+        "duration": 111,
+        "artist": "KARUT"
+    },
+    "theme_322": {
+        "code": "theme_322",
+        "name": "Crystal Night",
+        "duration": 112,
+        "artist": "Nor"
+    },
+    "theme_323": {
+        "code": "theme_323",
+        "name": "Starlight Sky",
+        "duration": 113,
+        "artist": "Unknown"
+    },
+    "theme_324": {
+        "code": "theme_324",
+        "name": "Future Nights",
+        "duration": 114,
+        "artist": "Mitsukiyo"
+    },
+    "theme_325": {
+        "code": "theme_325",
+        "name": "Neon Sky",
+        "duration": 115,
+        "artist": "KARUT"
+    },
+    "theme_326": {
+        "code": "theme_326",
+        "name": "Digital Horizon",
+        "duration": 116,
+        "artist": "Nor"
+    },
+    "theme_327": {
+        "code": "theme_327",
+        "name": "Urban Echo",
+        "duration": 117,
+        "artist": "Unknown"
+    },
+    "theme_328": {
+        "code": "theme_328",
+        "name": "Midnight Mystery",
+        "duration": 118,
+        "artist": "Mitsukiyo"
+    },
+    "theme_329": {
+        "code": "theme_329",
+        "name": "Neon Rush",
+        "duration": 119,
+        "artist": "KARUT"
+    },
+    "theme_330": {
+        "code": "theme_330",
+        "name": "Sunset Boulevard",
+        "duration": 120,
+        "artist": "Nor"
+    },
+    "theme_331": {
+        "code": "theme_331",
+        "name": "Cybernetic Pulse",
+        "duration": 121,
+        "artist": "Unknown"
+    },
+    "theme_332": {
+        "code": "theme_332",
+        "name": "Spring Blossom",
+        "duration": 122,
+        "artist": "Mitsukiyo"
+    },
+    "theme_333": {
+        "code": "theme_333",
+        "name": "Electric Dawn",
+        "duration": 123,
+        "artist": "KARUT"
+    },
+    "theme_334": {
+        "code": "theme_334",
+        "name": "Silent Path",
+        "duration": 124,
+        "artist": "Nor"
+    },
+    "theme_335": {
+        "code": "theme_335",
+        "name": "Golden Gate",
+        "duration": 125,
+        "artist": "Unknown"
+    },
+    "theme_336": {
+        "code": "theme_336",
+        "name": "Eternal Light",
+        "duration": 126,
+        "artist": "Mitsukiyo"
+    },
+    "theme_337": {
+        "code": "theme_337",
+        "name": "Night City",
+        "duration": 127,
+        "artist": "KARUT"
+    },
+    "theme_338": {
+        "code": "theme_338",
+        "name": "Dream Chaser",
+        "duration": 128,
+        "artist": "Nor"
+    },
+    "theme_339": {
+        "code": "theme_339",
+        "name": "Starlight Avenue",
+        "duration": 129,
+        "artist": "Unknown"
+    },
+    "theme_340": {
+        "code": "theme_340",
+        "name": "Crystal Palace",
+        "duration": 130,
+        "artist": "Mitsukiyo"
+    },
+    "theme_341": {
+        "code": "theme_341",
+        "name": "Rhythm Nation",
+        "duration": 131,
+        "artist": "KARUT"
+    },
+    "theme_342": {
+        "code": "theme_342",
+        "name": "Future Blues",
+        "duration": 132,
+        "artist": "Nor"
+    },
+    "theme_343": {
+        "code": "theme_343",
+        "name": "Final Showdown",
+        "duration": 145,
+        "artist": "KARUT"
+    },
+    "theme_343_alt1": {
+        "code": "theme_343_alt1",
+        "name": "Final Showdown (Ambient Mix)",
+        "duration": 120,
+        "artist": "Mitsukiyo"
+    },
+    "theme_343_alt2": {
+        "code": "theme_343_alt2",
+        "name": "Final Showdown (Battle Version)",
+        "duration": 160,
+        "artist": "KARUT"
+    },
+    "theme_343_short": {
+        "code": "theme_343_short",
+        "name": "Final Showdown (Short Edit)",
+        "duration": 85,
+        "artist": "Nor"
+    }
+}
